@@ -1,5 +1,5 @@
 ## Title: AchieveAche
-## Version: 1.11
+## Version: 1.12
 ## Author: Partouf
 ## Interface: 40402
 ## X-LoadOn-Slash: /aa, /achieveache
