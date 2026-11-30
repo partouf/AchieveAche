@@ -1,0 +1,9 @@
+## Title: AchieveAche
+## Version: 1.10
+## Author: Partouf
+## Interface: 16001
+## AllowLoadGameType: camelot
+## X-LoadOn-Slash: /aa, /achieveache
+
+AchieveAcheFrame.xml
+AchieveAcheFrame.lua
